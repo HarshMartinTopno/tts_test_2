@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+*.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio output files
+*.mp3
+*.wav
+
+# Environment and secrets
+.env
+
+# Conda environment
+*.conda
+*.yml
+
+# Test output
+test_output_azure.mp3

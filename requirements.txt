@@ -1,0 +1,19 @@
+# Azure Speech SDK (optional, for direct SDK usage instead of REST API)
+azure-cognitiveservices-speech==1.38.0
+
+# LangChain + OpenAI
+langchain==0.2.12
+langchain-openai==0.1.19
+openai==1.40.6
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Core HTTP requests
+requests==2.32.3
+
+# Google Cloud TTS
+google-cloud-texttospeech==2.16.4
+
+# Optional: audio chunk merging (requires ffmpeg installed separately)
+pydub==0.25.1
